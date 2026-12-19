@@ -5,7 +5,7 @@
 %define devname %mklibname -d resvg
 
 Name:           resvg
-Version:        0.47.0
+Version:        0.51.0
 Release:        1
 Summary:        SVG rendering library
 License:        Apache-2.0 OR MIT
